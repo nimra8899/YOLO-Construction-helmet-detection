@@ -167,7 +167,7 @@ No additional configuration is required.
 - **Ultralytics YOLOv8**
 - **OpenCV**
 - **Streamlit**
-- **Hugging Face Spaces** (deployment)
+
 
 ---
 
